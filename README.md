@@ -2,4 +2,4 @@
 
 Program liczy słowa rozdzielone białymi znakami.
 
-Przykłady do uzupełnienia.
+- `"kajak"` → 1 słowo
